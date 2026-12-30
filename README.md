@@ -1,8 +1,12 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/header-b-dark.svg"><img src="assets/v2/header-b-light.svg" alt="Tanishq Bafna. Product &amp; UX designer, Mumbai. I design products and build them with AI." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/header-b-dark.svg"><img src="assets/v2/header-b-light.svg" alt="Tanishq Bafna. Product &amp; UX designer. HCI · design systems · AI-assisted design tooling. I design products and build them with AI." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/building-dark.svg"><img src="assets/v2/building-light.svg" alt="What I am building" width="100%"></picture>
 
-<a href="https://github.com/TANISHQBAFNA/resolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/band-resolve-dark.svg"><img src="assets/v2/band-resolve-light.svg" alt="Resolve, a Figma and AI plugin: tells AI which real Figma parts to use, then checks the screen. Shows a check result: components pass, proper use fails." width="100%"></picture></a>
+<a href="https://tanishqbafna.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/band-portfolio-dark.svg"><img src="assets/v2/band-portfolio-light.svg" alt="Portfolio at tanishqbafna.com: case studies in product and UX, from banking to AI tools. Shows the site with its three main case studies: SME Banking, Plootus.ai and AI Workflow." width="100%"></picture></a>
+
+<a href="https://github.com/TANISHQBAFNA/resolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/band-resolve-dark.svg"><img src="assets/v2/band-resolve-light.svg" alt="Resolve 0.3.0, a plugin for Claude Code and Cursor: your AI asks which real parts to use, in Figma or in code, then checks the screen. Shows the two workflows: Figma library to a checked Figma screen, and coded components or MDIL to a checked HTML prototype." width="100%"></picture></a>
+
+<a href="https://github.com/TANISHQBAFNA/MDIL-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/band-mdil-dark.svg"><img src="assets/v2/band-mdil-light.svg" alt="MDIL, the Multidimensional Intelligence Layer, a plugin for Claude Code and Cursor: turns a component codebase into one shared knowledge layer. Shows the five kinds of knowledge (Components, Usage, Patterns, Rules, Gaps) and the layer order: core design system, product, client, project. The most specific layer wins." width="100%"></picture></a>
 
 <a href="https://infoviz-cs5764.web.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v2/band-infoviz-dark.svg"><img src="assets/v2/band-infoviz-light.svg" alt="Housing story, an info vis scroll story in D3.js: Virginia and Mumbai homes, told as a 15-step scroll story. Shows a frame of the story with a county map and its price panel." width="100%"></picture></a>
 
